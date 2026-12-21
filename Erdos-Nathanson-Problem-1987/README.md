@@ -1,0 +1,9 @@
+# Erdős–Nathanson (1987)
+
+P. Erdős and M. B. Nathanson, [*Problems and results on minimal bases in additive number theory*](https://doi.org/10.1007/BFb0072974), in *Number Theory* (New York, 1984–1985), Lecture Notes in Mathematics **1240**, Springer, Berlin, 1987, 87–96.
+
+| Topic | Source | Paper | PDF |
+| --- | --- | --- | --- |
+| Deletion thresholds for asymptotic bases | [p. 91](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1987-59.pdf#page=5) | [On a problem of Erdős and Nathanson concerning asymptotic bases](Deletion-Thresholds/) | [PDF](Deletion-Thresholds/Erdos-Nathanson-Problem.pdf) |
+
+[All papers](../)
