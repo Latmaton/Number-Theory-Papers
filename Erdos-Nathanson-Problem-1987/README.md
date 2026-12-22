@@ -5,5 +5,6 @@ P. Erdős and M. B. Nathanson, [*Problems and results on minimal bases in additi
 | Topic | Source | Paper | PDF |
 | --- | --- | --- | --- |
 | Deletion thresholds for asymptotic bases | [p. 91](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1987-59.pdf#page=5) | [On a problem of Erdős and Nathanson concerning asymptotic bases](Deletion-Thresholds/) | [PDF](Deletion-Thresholds/Erdos-Nathanson-Problem.pdf) |
+| Explicit thin sets of squares | [p. 89](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1987-59.pdf#page=3) | [On a problem of Erdős and Nathanson concerning sums of squares](Explicit-Square-Bases/) | [PDF](Explicit-Square-Bases/Ding-Liu-EN02.pdf) |
 
 [All papers](../)
