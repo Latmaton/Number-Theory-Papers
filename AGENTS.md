@@ -17,7 +17,18 @@
 - The root README lists the paper title, authors in the order printed, year, problem collection and PDF. The collection README identifies the original source and links each topic to the relevant page, paper directory and PDF. Update affected entries together and avoid duplicate rows.
 - Start the paper README with the exact title, authors and a relative PDF link. State the original question with a source and page when available. Give a separate heading to a quantitative version or other variant when the distinction affects the claim.
 - Summarize the main results with their hypotheses, ranges, theorem numbers and remaining cases. Distinguish preprints from journal publications. Preserve the authors' approved disclosure for this paper. End with links back to the collection and the catalogue.
-- Use concise English, relative links and GitHub-compatible math. Keep long equations outside tables. Check that Markdown renders inequalities, set braces and absolute values correctly.
+- Write concise English. When a paper addresses problems from several collections, cite each public source and explain the precise scope of each result. Keep internal assessments and review notes out of the catalogue.
+- For a new proof or a substantive revision, check the review status of the version being described. Distinguish a claimed result, an independently checked proof and a journal publication. A preprint listing alone does not establish verification or priority.
+
+## Markdown and README previews
+
+**Use native GitHub Markdown wherever it can express the content.** Apply this to every README, including catalogue and collection pages, and to other Markdown files.
+
+- Use headings, paragraphs, lists, emphasis, simple tables and relative links. Leave blank lines around blocks. Use plain text for titles, author names, theorem numbers and citations. Avoid raw HTML, layout tricks and pasted LaTeX document structure.
+- Reserve math for actual notation. Use `$...$` for short expressions and a fenced `math` block or `$$` on separate lines for displays. Use one delimiter style per expression. Put long formulas outside lists and tables when that makes them easier to read.
+- Expand manuscript macros. For example, write `$\mathcal{A}$` and `$\mathrm{rad}(n)$`. Replace `\section`, `\begin{theorem}`, `\ref` and `\cite` with headings, bold labels, verified numbers and Markdown links. Keep the mathematical meaning and hypotheses intact.
+- Keep table cells short. Escape literal pipes as `\|` in text. For mathematical bars use `\lvert A\rvert` or `\mid` as appropriate, or move the expression below the table.
+- Preview each edited README. Check headings, list indentation, table columns, links, dollar delimiters, braces, subscripts, inequalities and absolute values. Simplify broken markup and check again. If GitHub preview is unavailable, check a local GitHub Flavored Markdown rendering and flag anything still unverified, especially math rendering.
 
 ## Verification
 
