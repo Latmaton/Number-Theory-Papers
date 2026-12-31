@@ -21,6 +21,7 @@ The year refers to the version linked below.
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
 | [On a problem of Sós concerning sequences with locally small sumsets](Croot-Lev-2007/Local-Sumsets/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](Croot-Lev-2007/Local-Sumsets/Sos-Local-Sumsets.pdf) |
+| [On Problem 7.15 of Croot and Lev](Croot-Lev-2007/Freiman-Isomorphisms/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](Croot-Lev-2007/Freiman-Isomorphisms/Manuscript.pdf) |
 
 ### [Memorial to Javier Cilleruelo (2018)](Cilleruelo-Memorial-2018/)
 
@@ -50,7 +51,7 @@ The year refers to the version linked below.
 | Additive Number Theory | Asymptotic bases | [Deletion thresholds](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/) · [Sparse modifications and minimal bases](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/) |
 | Additive Number Theory | Representations by sums | [Thin sets of squares](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/) · [Exponential sequences](https://github.com/Latmaton/d-complete) · [Powered numbers](https://github.com/Latmaton/powered-numbers) |
 | Additive Number Theory | Random additive bases | [Pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) |
-| Additive Combinatorics | Inverse problems | [Locally small sumsets](Croot-Lev-2007/Local-Sumsets/) |
+| Additive Combinatorics | Inverse problems | [Locally small sumsets](Croot-Lev-2007/Local-Sumsets/) · [Freiman isomorphisms](Croot-Lev-2007/Freiman-Isomorphisms/) |
 | Additive Combinatorics | Sumsets and product sets | [Simultaneous MSTD and MPTQ sets](CANT-2009-2025/Simultaneous-MSTD-MPTQ/) |
 | Multiplicative Number Theory | Radicals of integers | [Powered numbers](https://github.com/Latmaton/powered-numbers) |
 
