@@ -40,4 +40,6 @@ The year refers to the version linked below.
 | Additive Number Theory | Random additive bases | [Pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) |
 | Multiplicative Number Theory | Radicals of integers | [Powered numbers](https://github.com/Latmaton/powered-numbers) |
 
+*AI tools help maintain this repository and draft paper summaries. For precise statements and proofs, please consult the linked papers.*
+
 [Repository maintenance guidelines](AGENTS.md)
