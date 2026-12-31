@@ -20,7 +20,8 @@
 
 ## Catalogue and paper pages
 
-- List each paper under **Papers by Problem Collection** or **Independent Research Papers** in the root README. Link the exact title to the paper page or project. Give the authors in the order printed, the year of the linked version and a labelled PDF link. Use a verified year and distinguish preprints from published versions.
+- List each paper under **Papers by Problem Collection** or **Independent Research Papers** in the root README. Link the exact title to the paper page or project. Give the year of the linked version and a labelled PDF link. Use a verified year and distinguish preprints from published versions.
+- In the root README’s **Authors** column, list every author in the order printed in the paper. Use given-name initials with periods followed by the full surname, as in `Y. Ding and H. Liu` or `Y. Ding, H. Li, H. Liu and Z. Zhang`. Use this format when adding or updating entries in either section. Keep full author names on individual paper pages and in the independent papers index.
 - In **Browse by Research Area**, include papers from both sections. Use short topic links. Keep the root catalogue, subject links and relevant section README in sync in the same commit.
 - For a named collection, link its heading to the collection directory. Its README identifies the original source and links each topic to the relevant page, paper directory and PDF.
 - Start each locally hosted paper README with the exact title, authors and a relative PDF link. State the original question with a source and page when available. Give a separate heading to a quantitative version or other variant when the distinction affects the claim.

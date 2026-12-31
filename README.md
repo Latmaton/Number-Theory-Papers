@@ -12,15 +12,15 @@ The year refers to the version linked below.
 
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
-| [On a problem of Erdős and Nathanson concerning asymptotic bases](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/) | Yuchen Ding and Honghu Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/Erdos-Nathanson-Problem.pdf) |
-| [On a problem of Erdős and Nathanson concerning sums of squares](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/) | Yuchen Ding and Honghu Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/Ding-Liu-EN02.pdf) |
-| [On a problem of Erdős and Nathanson concerning minimal asymptotic bases](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/) | Yuchen Ding and Honghu Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/EN09.pdf) |
+| [On a problem of Erdős and Nathanson concerning asymptotic bases](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/) | Y. Ding and H. Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/Erdos-Nathanson-Problem.pdf) |
+| [On a problem of Erdős and Nathanson concerning sums of squares](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/) | Y. Ding and H. Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/Ding-Liu-EN02.pdf) |
+| [On a problem of Erdős and Nathanson concerning minimal asymptotic bases](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/) | Y. Ding and H. Liu | 2026 | [Preprint (PDF)](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/EN09.pdf) |
 
 ### [Memorial to Javier Cilleruelo (2018)](Cilleruelo-Memorial-2018/)
 
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
-| [On Problems 9 and 10 of Deshouillers concerning pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) | Yuchen Ding and Honghu Liu | 2027 | [Preprint (PDF)](Cilleruelo-Memorial-2018/Pseudo-Powers/P09-P10.pdf) |
+| [On Problems 9 and 10 of Deshouillers concerning pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](Cilleruelo-Memorial-2018/Pseudo-Powers/P09-P10.pdf) |
 
 ## Independent Research Papers
 
@@ -28,8 +28,8 @@ The year refers to the version linked below.
 
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
-| [Density and d-completeness of exponential type sequences](https://github.com/Latmaton/d-complete) | Yuchen Ding, Huixi Li, Honghu Liu and Zihan Zhang | 2026 | [Preprint (PDF)](https://github.com/Latmaton/d-complete/blob/main/manuscript.pdf) |
-| [On sums of powered numbers](https://github.com/Latmaton/powered-numbers) | Yuchen Ding, Honghu Liu, and Jie Wang | 2026 | [Preprint (PDF)](https://github.com/Latmaton/powered-numbers/blob/main/powered_numbers_RG_11.pdf) |
+| [Density and d-completeness of exponential type sequences](https://github.com/Latmaton/d-complete) | Y. Ding, H. Li, H. Liu and Z. Zhang | 2026 | [Preprint (PDF)](https://github.com/Latmaton/d-complete/blob/main/manuscript.pdf) |
+| [On sums of powered numbers](https://github.com/Latmaton/powered-numbers) | Y. Ding, H. Liu and J. Wang | 2026 | [Preprint (PDF)](https://github.com/Latmaton/powered-numbers/blob/main/powered_numbers_RG_11.pdf) |
 
 ## Browse by Research Area
 
