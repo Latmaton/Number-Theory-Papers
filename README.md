@@ -34,6 +34,7 @@ The year refers to the version linked below.
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
 | [On a problem of Bloom concerning sums, differences, products and quotients](CANT-2009-2025/Simultaneous-MSTD-MPTQ/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](CANT-2009-2025/Simultaneous-MSTD-MPTQ/Manuscript.pdf) |
+| [On A Problem of Luan concerning a pair of Diophantine equations](CANT-2009-2025/Luan-Diophantine-Equations/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](CANT-2009-2025/Luan-Diophantine-Equations/CANT-2024-Luan.pdf) |
 
 ## Independent Research Papers
 
@@ -54,6 +55,7 @@ The year refers to the version linked below.
 | Additive Combinatorics | Inverse problems | [Locally small sumsets](Croot-Lev-2007/Local-Sumsets/) · [Freiman isomorphisms](Croot-Lev-2007/Freiman-Isomorphisms/) |
 | Additive Combinatorics | Sumsets and product sets | [Simultaneous MSTD and MPTQ sets](CANT-2009-2025/Simultaneous-MSTD-MPTQ/) |
 | Multiplicative Number Theory | Radicals of integers | [Powered numbers](https://github.com/Latmaton/powered-numbers) |
+| Diophantine Equations | Solvability in nonnegative integers | [Luan’s two densities](CANT-2009-2025/Luan-Diophantine-Equations/) |
 
 *AI tools help maintain this repository and draft paper summaries. For precise statements and proofs, please consult the linked papers.*
 
