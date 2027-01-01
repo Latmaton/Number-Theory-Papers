@@ -28,6 +28,7 @@ The year refers to the version linked below.
 | Paper | Authors | Year | Version |
 | --- | --- | --- | --- |
 | [On Problems 9 and 10 of Deshouillers concerning pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](Cilleruelo-Memorial-2018/Pseudo-Powers/P09-P10.pdf) |
+| [On a problem of Luca concerning monochromatic sums of palindromes](Cilleruelo-Memorial-2018/Monochromatic-Palindromes/) | Y. Ding and H. Liu | 2027 | [Preprint (PDF)](Cilleruelo-Memorial-2018/Monochromatic-Palindromes/P14.pdf) |
 
 ### [CANT Problem Sessions (2009–2025)](CANT-2009-2025/)
 
@@ -52,6 +53,7 @@ The year refers to the version linked below.
 | Additive Number Theory | Asymptotic bases | [Deletion thresholds](Erdos-Nathanson-Problem-1987/Deletion-Thresholds/) · [Sparse modifications and minimal bases](Erdos-Nathanson-Problem-1987/Minimal-Basis-Modification/) |
 | Additive Number Theory | Representations by sums | [Thin sets of squares](Erdos-Nathanson-Problem-1987/Explicit-Square-Bases/) · [Exponential sequences](https://github.com/Latmaton/d-complete) · [Powered numbers](https://github.com/Latmaton/powered-numbers) |
 | Additive Number Theory | Random additive bases | [Pseudo s-th powers](Cilleruelo-Memorial-2018/Pseudo-Powers/) |
+| Additive Number Theory | Monochromatic sums | [Palindromes](Cilleruelo-Memorial-2018/Monochromatic-Palindromes/) |
 | Additive Combinatorics | Inverse problems | [Locally small sumsets](Croot-Lev-2007/Local-Sumsets/) · [Freiman isomorphisms](Croot-Lev-2007/Freiman-Isomorphisms/) |
 | Additive Combinatorics | Sumsets and product sets | [Simultaneous MSTD and MPTQ sets](CANT-2009-2025/Simultaneous-MSTD-MPTQ/) |
 | Multiplicative Number Theory | Radicals of integers | [Powered numbers](https://github.com/Latmaton/powered-numbers) |
